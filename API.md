@@ -1,4 +1,3 @@
-## API
 <a name="API"></a>
 
 ## Introduction
