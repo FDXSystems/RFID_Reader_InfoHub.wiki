@@ -1,9 +1,6 @@
 
 # Welcome to the RFID_Reader_InfoHub wiki!
 <div style="text-align: center;">
-  <img src="assets/FDX_Systems_Logo.png" alt="RFID Reader Housing" style="display: block; margin-left: auto; margin-right: auto; width: 200px; height: auto;">
-</div>
-<div style="text-align: center;">
   <img src="assets/FDX_Systems_Logo.png" alt="RFID Reader Housing" style="display: block; margin-left: auto; margin-right: auto;">
 </div>
 In this Wiki you'll find detailed information about FDX RFID Readers
